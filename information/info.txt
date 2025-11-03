@@ -1,0 +1,7 @@
+les colours utilises  => {
+                            #27C7D4
+                            #FFFFFF
+                            #FDF0E7
+                            #FE9063
+                            #EA5863
+                            }
